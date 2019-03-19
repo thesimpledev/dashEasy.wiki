@@ -1,5 +1,5 @@
 #### Background and Overview
-`Dash Easy` is a chrome extension which helps keep your day centered and moving forward by having integral information about your day, all in one place.
+`Dash Easy` is a chrome extension which helps keep your day centered and moving forward by having integral information about your day, all in one dashboard.
 
 #### Functionality and MVP
 >###### Background Cycling
