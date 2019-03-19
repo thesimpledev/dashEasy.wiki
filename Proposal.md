@@ -23,7 +23,8 @@
 
 #### Architecture and Technologies
 * Vanilla Javascript for handling crud operations on resources
-* `Local Storage` for persisting data across tabs
+* `Local Storage API` for persisting data across tabs
+* `Geolocation API` for pulling weather at users location
 * `Unsplash API` for implementing background cycling
 * `OpenWeatherMap API` for implementing current weather
 
